@@ -1,7 +1,7 @@
 # RBX MINI X EZCRY
 ### 🚀 Next-Gen Roblox Multi-Account & Automation Manager
 **ผู้จัดทำและพัฒนาโดย (Developer): EZCRY**  
-**Version:** 2.1.0 (Release Edition — DPAPI Vault + Auto-Update)
+**Version:** 2.1.1 (Release Edition — Windows 10 Launch Fix + DPAPI Vault + Auto-Update)
 
 ---
 
@@ -41,4 +41,4 @@
 ## 👨‍💻 ข้อมูลผู้พัฒนา (Author & Credits)
 * **Program Name:** RBX MINI X EZCRY
 * **Developer / Creator:** EZCRY
-* **Release:** v2.1.0 Special Multi-Farm Edition (DPAPI Vault + Auto-Update)
+* **Release:** v2.1.1 Special Multi-Farm Edition (Win10 Launch Fix + DPAPI Vault + Auto-Update)
