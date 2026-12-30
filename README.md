@@ -1,2 +1,44 @@
-# RBX-MINI-X-EZCRY
-RBX MINI X EZCRY — Next-Gen Roblox Multi-Account &amp; Automation Manager (Windows DPAPI Vault + Auto-Update)
+# RBX MINI X EZCRY
+### 🚀 Next-Gen Roblox Multi-Account & Automation Manager
+**ผู้จัดทำและพัฒนาโดย (Developer): EZCRY**  
+**Version:** 2.1.0 (Release Edition — DPAPI Vault + Auto-Update)
+
+---
+
+## 🌟 จุดเด่นของโปรแกรม (Key Features)
+
+1. **⚡ ปลดล็อก Multi-Roblox สมบูรณ์แบบ:** เปิด Roblox หลายหน้าต่างได้พร้อมกันโดยไม่ชนกัน และจอเก่าไม่ถูกปิด
+2. **🔒 เข้ารหัส Cookie & Password ด้วย Windows DPAPI:** ป้องกันข้อมูลบัญชีใน `accounts.json` และ `.bak` บนดิสก์ผูกกับบัญชี Windows ของเครื่องนั้น พร้อมล็อก Localhost-Only API
+3. **🔄 ระบบ Auto-Update ผ่าน GitHub Releases:** ตรวจสอบเวอร์ชันใหม่ ตรวจสอบความถูกต้องไฟล์ด้วย SHA-256 และอัปเดตตัวเองอัตโนมัติโดยคงข้อมูลบัญชีและการตั้งค่าเดิมไว้ 100%
+4. **🔁 ระบบ Sequential Auto Relaunch & Frozen Watchdog:** เมื่อไอดีหลุด เด้ง Error Code (267/268/277/278/279/529) หรือจอค้าง โปรแกรมจะปิดและเปิดเข้าเกมใหม่อัตโนมัติทีละไอดี
+5. **🛡️ ระบบ Anti-AFK กันเกมตัด 20 นาที:** ส่งสัญญาณเบื้องหลังแบบ Auto-Clicker Safe ไม่แย่งเมาส์ ทำงานต่อเนื่อง 24 ชั่วโมง
+6. **🔇 ระบบ Core Audio Muter & RAM Optimizer:** ปิดเสียงเฉพาะ Roblox อัตโนมัติ และเคลียร์ RAM / ลดภาระ CPU จอเบื้องหลัง
+7. **🪟 Auto Window Arranger & Farm Scheduler:** จัดเรียงหน้าต่างแบบ Grid, ตั้งเวลาเปิด-ปิดฟาร์ม และจำกัดชั่วโมงเปิดรายจอ
+8. **🌐 Chromium Web Login อัตโนมัติ:** ล็อกอิน Roblox ผ่านหน้าต่างเว็บในตัว ดึงเซสชันเข้าโปรแกรมอัตโนมัติ และแยกโปรไฟล์ชัดเจน
+
+---
+
+## 📦 การติดตั้งและนำไปใช้งานบนเครื่องอื่น (Installation & Distribution)
+
+> 🔒 **Clean Profile 100%:** ทั้งตัวติดตั้งและชุดพกพาถูกออกแบบมาให้เป็นระบบโปรแกรมสะอาดบริสุทธิ์ ไม่มีบัญชี, รหัสผ่าน, คุกกี้ หรือเซสชันส่วนตัวใดๆ ตกค้าง ปลอดภัยในการนำไปติดตั้งบนเครื่องอื่นหรือแจกจ่ายให้ผู้อื่นใช้งานได้ทันที
+
+โปรแกรมได้รับการออกแบบให้สามารถนำไปติดตั้งหรือใช้งานบนคอมพิวเตอร์เครื่องอื่นได้ทันที **โดยไม่จำเป็นต้องติดตั้งโปรแกรมเสริมหรือดาวน์โหลด Node.js เพิ่มเติม** (มี Runtime ในตัว)
+
+### 1. วิธีติดตั้งด้วยตัว Setup Installer (แนะนำสำหรับผู้ใช้ทั่วไป)
+* ดับเบิลคลิกไฟล์ **`RBX-MINI-X-EZCRY-Setup.exe`**
+* หน้าต่าง Setup Wizard จะเปิดขึ้นมา พร้อมแสดงโลโก้และชื่อผู้พัฒนา **EZCRY**
+* เลือกโฟลเดอร์ที่ต้องการติดตั้ง (หรือใช้ค่าเริ่มต้น)
+* ติ๊กเลือกสร้างไอคอนบนหน้าจอ Desktop และ Start Menu
+* กด **Install** โปรแกรมจะทำการติดตั้งและสร้างทางลัดให้อัตโนมัติ พร้อมเปิดใช้งานได้ทันที!
+* มีไฟล์ `Uninstall.exe` สำหรับถอนการติดตั้งได้อย่างสมบูรณ์
+
+### 2. วิธีใช้งานแบบ Portable (ไม่ต้องติดตั้ง)
+* แตกไฟล์ **`RBX-MINI-X-EZCRY-Portable.zip`** ไว้ในโฟลเดอร์ที่ต้องการ (หรือใส่ Flash Drive)
+* ดับเบิลคลิกเปิดไฟล์ **`RBX-MINI-X-EZCRY.exe`** เพื่อเริ่มใช้งานได้ทันที
+
+---
+
+## 👨‍💻 ข้อมูลผู้พัฒนา (Author & Credits)
+* **Program Name:** RBX MINI X EZCRY
+* **Developer / Creator:** EZCRY
+* **Release:** v2.1.0 Special Multi-Farm Edition (DPAPI Vault + Auto-Update)
